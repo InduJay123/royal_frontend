@@ -16,7 +16,7 @@ const Contact:React.FC = () => {
         message: e.target.message.value
     };
 
-    const res = await fetch("http://localhost:5000/send-email", {
+    const res = await fetch(`${import.meta.env.VITE_API_URL}/contact`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData)
