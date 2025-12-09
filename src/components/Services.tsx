@@ -2,8 +2,8 @@ import { Package, Settings, Wrench } from "lucide-react";
 
 const Services:React.FC = () => {
     return(
-        <div className="bg-black/95 py-20 font-rajdhani">
-            <div className="container mx-auto px-6 sm:px-12 md:px-20 lg:px-32 xl:px-40 ">
+        <div className="w-full bg-black/95 py-20 font-rajdhani">
+            <div className="w-full mx-auto px-4s sm:px-12 md:px-20 lg:px-32 xl:px-40 ">
                 <div className="mx-auto text-center animate-fade-in">
                     <h1 className="text-6xl md:text-6xl sm:text-5xl text-white font-bold mb-6"> OUR SERVICES</h1>
                     <div className="w-24 h-1 mx-auto bg-yellow-500 leading-relaxed mb-12"></div>
